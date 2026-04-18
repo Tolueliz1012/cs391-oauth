@@ -7,4 +7,5 @@ export const { handlers, signIn, signOut, auth } = NextAuth({
       checks: ["state"],
     }),
   ],
+  trustHost: true,
 });
